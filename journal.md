@@ -43,3 +43,8 @@ buid à 80% si endessous ca echoue
    Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.78, but expected minimum is 0.80
 
    nextPatch non couvert
+
+pour bug
+    Total bugs: 1
+[ERROR] High: Comparison of String parameter using == or != in org.sebsy.cicd.Version.sameLabel(String, String) [org.sebsy.cicd.Version] At Version.java:[line 68] ES_COMPARING_PARAMETER_STRING_WITH_EQ
+[INFO] 

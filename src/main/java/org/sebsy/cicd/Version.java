@@ -63,4 +63,9 @@ public record Version(int major, int minor, int patch) implements Comparable<Ver
   public String toString() {
     return major + "." + minor + "." + patch;
   }
+
+   public boolean sameLabel(String a, String b) {
+    return a.equals(b);
+  }
+
 }
