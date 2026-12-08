@@ -23,3 +23,23 @@ Error: Process completed with exit code 1.
 
 
 "0.1.0-SNAPSHOT"
+
+## TP 08
+
+test 
+arrange: rien à préparer ici
+act: version.parse("1.4.2")
+assert: major minor et patch qui valent 1,4 et 2
+
+buid à 80% si endessous ca echoue
+
+| Moment  | Tests | Couverture `Version` | Couverture `App` |
+   | ------- | ----- | -------------------- | ---------------- |
+   | étape 2 |   4    |         72%          |  0                |
+   | étape 6 |   7    |           78%          |    0              |
+   | étape 8 |   8    |          86%            |            0      |
+
+
+   Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.78, but expected minimum is 0.80
+
+   nextPatch non couvert
