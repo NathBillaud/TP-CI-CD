@@ -77,3 +77,12 @@ j'ai pris un test qui couvre du parse donc je suis reste dans la limite si autre
    curl: (22) The requested URL returned error: 503
     ##[error]/health KO
     ##[error]Process completed with exit code 1.
+
+
+    
+latest
+sha-b4bf134
+Published 3 minutes ago · Digest …
+sha256:169f12235304a6e8f7be52cc72f3c80a5dce9a76d62c5130ce93bbfff6e3adc5
+`latest` et `sha-b4bf134` (digest `sha256:169f1223…`).
+-`latest` changera à la prochaine fusion sur `main` ; `sha-b4bf134` restera fixe.
