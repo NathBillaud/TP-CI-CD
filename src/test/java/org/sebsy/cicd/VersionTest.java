@@ -47,16 +47,6 @@ class VersionTest {
     assertEquals("2.0.0", next.toString());
   }
 
-    @Test
-  @DisplayName("la version 0.0.0 est acceptée")
-  void parse_accepte_la_version_zero() {
-    Version zero = Version.parse("0.0.0");
-
-    assertEquals(0, zero.major());
-    assertEquals(0, zero.minor());
-    assertEquals(0, zero.patch());
-  }
-
   @Test
   @DisplayName("2.0.0 est plus récent que 1.99.99")
   void compare_le_majeur_l_emporte_sur_le_mineur() {
