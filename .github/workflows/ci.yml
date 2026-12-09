@@ -14,6 +14,7 @@ jobs:
     permissions:
       contents: read
       checks: write   # dorny/test-reporter publie son rapport comme un check
+      issues: write   # gh issue create ouvre l'Issue en cas d'échec sur main
     strategy:
       fail-fast: false
       matrix:
@@ -38,3 +39,11 @@ jobs:
           name: demo-cicd-jar
           path: target/demo-cicd-*.jar
           if-no-files-found: error
+      - name: Ouvrir une Issue si main est rouge
+        if: failure() && github.ref == 'refs/heads/main' && matrix.java == '25'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create --repo "${{ github.repository }}" \
+            --title "CI rouge sur main (run #${{ github.run_number }})" \
+            --body "Le run #${{ github.run_number }} a échoué : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
