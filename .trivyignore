@@ -1,0 +1,2 @@
+# 2026-12-10 : dérogation de test (TP 10, étape 7). libc-bin de l'image de base, correctif Ubuntu 8.13 attendu. À supprimer après vérification.
+CVE-2026-136270
