@@ -73,3 +73,7 @@ j'ai pris un test qui couvre du parse donc je suis reste dans la limite si autre
    je sais pas 
    si pom cache on va telecharge les dependance
    build plus long quand erreur ds pom
+
+   curl: (22) The requested URL returned error: 503
+    ##[error]/health KO
+    ##[error]Process completed with exit code 1.
