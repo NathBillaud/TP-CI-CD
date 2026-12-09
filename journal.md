@@ -43,3 +43,37 @@ buid à 80% si endessous ca echoue
    Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.78, but expected minimum is 0.80
 
    nextPatch non couvert
+
+       CI / build (21) (pull_request)
+    CI / build (21) (pull_request)Successful in 16s
+    Required
+    CI / build (25) (pull_request)
+    CI / build (25) (pull_request)Successful in 10s
+    Required
+
+Copilot can watch this pull request
+
+Copilot can monitor this pull request for failed Actions workflows and merge conflicts and fix them automatically.
+
+j'ai pris un test qui couvre du parse donc je suis reste dans la limite si autre test ca aurait ete cassé
+
+# TP 09 — Image Docker → GHCR
+
+
+| Mesure                                        | Valeur |
+   | --------------------------------------------- | ------ |
+   | taille de `demo-cicd:local` (étape 3)         |     443 mb/109mb      |
+   | taille de `maven:3.9-eclipse-temurin-25`      |    694mb/ 181 mb    |
+   | contexte avant `.dockerignore` (étape 5)      |    6.14/8.82    |
+   | contexte après `.dockerignore`                |        |
+   | premier build en CI (étape 7)                 |        |
+   | second build en CI                            |        |
+   | visibilité du paquet à sa création (étape 12) |        |
+
+   je sais pas 
+   si pom cache on va telecharge les dependance
+   build plus long quand erreur ds pom
+
+   curl: (22) The requested URL returned error: 503
+    ##[error]/health KO
+    ##[error]Process completed with exit code 1.
